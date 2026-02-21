@@ -1,5 +1,3 @@
-# Ecommerce-Sales-Analysis-Power-BI-Dashboard
-
 # Ecommerce Sales Analysis – Power BI Dashboard
 
 ## 📌 Live Dashboard Link
@@ -7,11 +5,10 @@ https://app.powerbi.com/view?r=eyJrIjoiOTI0YjE2NzctNDE1Yi00MTlmLWIyYmMtODdjNjg4N
 
 ### 📊 1. Sales Analysis Page  
 
-[![Sales Analysis Preview](/SALES%20ANALYSIS%20PAGE.jpeg)](https://github.com/nikhilhattiholi/E-commerce/blob/main/Sales%20Analysis.png)
-
+![Sales Analysis Preview](/Sales%20Analysis.png)
 ### ℹ️ 2. Vendor Details  
 
-[![Info Page Preview](/INFO%20PAGE.jpeg)](https://github.com/nikhilhattiholi/E-commerce/blob/main/Vendor%20Detail.png)
+![Info Page Preview](/Vendor%20Detail.png)
 
 ## 📌 Project Overview
 
